@@ -1,12 +1,16 @@
 # Vanessas Hörecke
 
-A simple German page with two individual audio downloads and printable QR codes.
+A simple German page with individual audio downloads and printable QR codes.
 
-Put the recordings in `dist/audio/` with these filenames:
+Recordings are stored in `dist/audio/` and listed in `dist/config.js`:
 
-- `nikolaus-felix.m4a`
-- `nikolaus-d.m4a`
+- `nikolaus felix.m4a` — Nikolaus Felix
+- `nikholaus d.m4a` — Nikolaus D
+- `weinachten in schweden.m4a` — Weihnachten in Schweden
+- `weihnachten in lappland.m4a` — Weihnachten in Lappland
 
-The page displays each download and its QR code when the matching audio file exists. The QR codes lead directly to their respective audio files. To publish an update, commit and push the changes; GitHub Pages uses `.github/workflows/pages.yml` to deploy the contents of `dist/`.
+Each recording has a matching card in `dist/index.html`. Its download and QR code become available when the audio file exists. QR codes link directly to the audio files.
+
+To publish an update, commit and push the changes; GitHub Pages uses `.github/workflows/pages.yml` to deploy `dist/`.
 
 To preview locally, run `python -m http.server 8000 --directory dist` from this folder and visit http://localhost:8000.

@@ -18,24 +18,16 @@
     <div class="eyebrow">KLEINE WEIHNACHTSGRÜSSE</div>
     <h1>Scannen. Herunterladen.<br><span>Zuhören.</span></h1>
     <p class="intro">Welchen Gruß möchtest du hören?</p>
+    <div class="recording-filter">
+      <label for="recording-selection">Aufnahmen auswählen</label>
+      <select id="recording-selection">
+        <option value="weihnachten" selected>Weihnachten · Neueste Aufnahmen</option>
+        <option value="nikolaus">Nikolaus · Frühere Aufnahmen</option>
+        <option value="all">Alle Aufnahmen</option>
+      </select>
+    </div>
     <section class="recording-grid" aria-label="Weihnachtsgrüße zum Anhören">
-      <article class="download-card" data-recording="nikolaus-felix" aria-labelledby="title-nikolaus-felix">
-        <div class="recording-label"><span class="audio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 13H3v7h4v-7Zm16 0h1v7h-4v-7Z"/></svg></span><div><h2 id="title-nikolaus-felix">Nikolaus Felix</h2><span class="filetype">Weihnachtsgruß · Audio</span></div></div>
-        <div class="qr-frame" data-qr><div class="qr-placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M30 10H10v20m60-20h20v20M10 70v20h20m60-20v20H70"/><path d="M37 53V40a13 13 0 0 1 26 0v13M37 48h-6v18h12V48Zm26 0h6v18H57V48Z"/></g></svg><span>Der QR-Code<br>kommt bald</span></div></div>
-        <p class="qr-instruction" data-instruction>Felix' Aufnahme kommt bald.</p>
-        <a class="download-button" data-download role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Gruß herunterladen</a>
-        <button class="save-qr" data-save hidden>QR-Code speichern</button>
-        <p class="download-status" data-status role="status">Bald für dich da</p>
-      </article>
-      <article class="download-card" data-recording="nikolaus-d" aria-labelledby="title-nikolaus-d">
-        <div class="recording-label"><span class="audio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 13H3v7h4v-7Zm16 0h1v7h-4v-7Z"/></svg></span><div><h2 id="title-nikolaus-d">Nikolaus D</h2><span class="filetype">Weihnachtsgruß · Audio</span></div></div>
-        <div class="qr-frame" data-qr><div class="qr-placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M30 10H10v20m60-20h20v20M10 70v20h20m60-20v20H70"/><path d="M37 53V40a13 13 0 0 1 26 0v13M37 48h-6v18h12V48Zm26 0h6v18H57V48Z"/></g></svg><span>Der QR-Code<br>kommt bald</span></div></div>
-        <p class="qr-instruction" data-instruction>Die Aufnahme kommt bald.</p>
-        <a class="download-button" data-download role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Gruß herunterladen</a>
-        <button class="save-qr" data-save hidden>QR-Code speichern</button>
-        <p class="download-status" data-status role="status">Bald für dich da</p>
-      </article>
-      <article class="download-card" data-recording="weihnachten-schweden" aria-labelledby="title-weihnachten-schweden">
+      <article class="download-card" data-group="weihnachten" data-recording="weihnachten-schweden" aria-labelledby="title-weihnachten-schweden">
         <div class="recording-label"><span class="audio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 13H3v7h4v-7Zm16 0h1v7h-4v-7Z"/></svg></span><div><h2 id="title-weihnachten-schweden">Weihnachten in Schweden</h2><span class="filetype">Weihnachtsgruß · Audio</span></div></div>
         <div class="qr-frame" data-qr><div class="qr-placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M30 10H10v20m60-20h20v20M10 70v20h20m60-20v20H70"/><path d="M37 53V40a13 13 0 0 1 26 0v13M37 48h-6v18h12V48Zm26 0h6v18H57V48Z"/></g></svg><span>Der QR-Code<br>kommt bald</span></div></div>
         <p class="qr-instruction" data-instruction>Die Aufnahme kommt bald.</p>
@@ -43,8 +35,24 @@
         <button class="save-qr" data-save hidden>QR-Code speichern</button>
         <p class="download-status" data-status role="status">Bald für dich da</p>
       </article>
-      <article class="download-card" data-recording="weihnachten-lappland" aria-labelledby="title-weihnachten-lappland">
+      <article class="download-card" data-group="weihnachten" data-recording="weihnachten-lappland" aria-labelledby="title-weihnachten-lappland">
         <div class="recording-label"><span class="audio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 13H3v7h4v-7Zm16 0h1v7h-4v-7Z"/></svg></span><div><h2 id="title-weihnachten-lappland">Weihnachten in Lappland</h2><span class="filetype">Weihnachtsgruß · Audio</span></div></div>
+        <div class="qr-frame" data-qr><div class="qr-placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M30 10H10v20m60-20h20v20M10 70v20h20m60-20v20H70"/><path d="M37 53V40a13 13 0 0 1 26 0v13M37 48h-6v18h12V48Zm26 0h6v18H57V48Z"/></g></svg><span>Der QR-Code<br>kommt bald</span></div></div>
+        <p class="qr-instruction" data-instruction>Die Aufnahme kommt bald.</p>
+        <a class="download-button" data-download role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Gruß herunterladen</a>
+        <button class="save-qr" data-save hidden>QR-Code speichern</button>
+        <p class="download-status" data-status role="status">Bald für dich da</p>
+      </article>
+      <article class="download-card" hidden data-group="nikolaus" data-recording="nikolaus-felix" aria-labelledby="title-nikolaus-felix">
+        <div class="recording-label"><span class="audio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 13H3v7h4v-7Zm16 0h1v7h-4v-7Z"/></svg></span><div><h2 id="title-nikolaus-felix">Nikolaus Felix</h2><span class="filetype">Weihnachtsgruß · Audio</span></div></div>
+        <div class="qr-frame" data-qr><div class="qr-placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M30 10H10v20m60-20h20v20M10 70v20h20m60-20v20H70"/><path d="M37 53V40a13 13 0 0 1 26 0v13M37 48h-6v18h12V48Zm26 0h6v18H57V48Z"/></g></svg><span>Der QR-Code<br>kommt bald</span></div></div>
+        <p class="qr-instruction" data-instruction>Felix' Aufnahme kommt bald.</p>
+        <a class="download-button" data-download role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Gruß herunterladen</a>
+        <button class="save-qr" data-save hidden>QR-Code speichern</button>
+        <p class="download-status" data-status role="status">Bald für dich da</p>
+      </article>
+      <article class="download-card" hidden data-group="nikolaus" data-recording="nikolaus-d" aria-labelledby="title-nikolaus-d">
+        <div class="recording-label"><span class="audio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 13H3v7h4v-7Zm16 0h1v7h-4v-7Z"/></svg></span><div><h2 id="title-nikolaus-d">Nikolaus D</h2><span class="filetype">Weihnachtsgruß · Audio</span></div></div>
         <div class="qr-frame" data-qr><div class="qr-placeholder"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M30 10H10v20m60-20h20v20M10 70v20h20m60-20v20H70"/><path d="M37 53V40a13 13 0 0 1 26 0v13M37 48h-6v18h12V48Zm26 0h6v18H57V48Z"/></g></svg><span>Der QR-Code<br>kommt bald</span></div></div>
         <p class="qr-instruction" data-instruction>Die Aufnahme kommt bald.</p>
         <a class="download-button" data-download role="link" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Gruß herunterladen</a>

@@ -14,3 +14,5 @@ Each recording has a matching card in `dist/index.html`. Its download and QR cod
 To publish an update, commit and push the changes; GitHub Pages uses `.github/workflows/pages.yml` to deploy `dist/`.
 
 To preview locally, run `python -m http.server 8000 --directory dist` from this folder and visit http://localhost:8000.
+
+The page opens with the latest Christmas recordings. The recording selector also offers the earlier Nikolaus recordings or all recordings, with Christmas first.

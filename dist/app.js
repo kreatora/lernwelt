@@ -2,6 +2,17 @@
   "use strict";
   const recordings = window.LEARNING_CONFIG?.recordings ?? [];
 
+  const selection = document.querySelector("#recording-selection");
+  function updateSelection() {
+    for (const card of document.querySelectorAll("[data-group]")) {
+      card.hidden = selection.value !== "all" && card.dataset.group !== selection.value;
+    }
+  }
+  if (selection) {
+    selection.addEventListener("change", updateSelection);
+    updateSelection();
+  }
+
   for (const recording of recordings) {
     const card = document.querySelector(`[data-recording="${recording.id}"]`);
     if (!card) continue;

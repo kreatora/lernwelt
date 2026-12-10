@@ -24,6 +24,24 @@ window.LEARNING_CONFIG = {
       url: "audio/weihnachten in lappland.m4a",
       title: "Weihnachten in Lappland",
       filename: "weihnachten-in-lappland.m4a"
+    },
+    {
+      id: "weihnachten-griechenland",
+      url: "audio/griechenland.m4a",
+      title: "Weihnachten in Griechenland",
+      filename: "weihnachten-in-griechenland.m4a"
+    },
+    {
+      id: "weihnachten-spanien",
+      url: "audio/spanien.m4a",
+      title: "Weihnachten in Spanien",
+      filename: "weihnachten-in-spanien.m4a"
+    },
+    {
+      id: "weihnachten-usa",
+      url: "audio/usa.m4a",
+      title: "Weihnachten in USA",
+      filename: "weihnachten-in-usa.m4a"
     }
   ]
 };

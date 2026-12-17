@@ -8,6 +8,8 @@ Recordings are stored in `dist/audio/` and listed in `dist/config.js`:
 - `nikholaus d.m4a` — Nikolaus D
 - `weinachten in schweden.m4a` — Weihnachten in Schweden
 - `weihnachten in lappland.m4a` — Weihnachten in Lappland
+- `schweden_neu.m4a` — Weihnachten in Schweden (neu)
+- `lappland_neu.m4a` — Weihnachten in Lappland (neu)
 
 Each recording has a matching card in `dist/index.html`. Its download and QR code become available when the audio file exists. QR codes link directly to the audio files.
 

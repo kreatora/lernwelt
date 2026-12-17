@@ -42,6 +42,18 @@ window.LEARNING_CONFIG = {
       url: "audio/usa.m4a",
       title: "Weihnachten in USA",
       filename: "weihnachten-in-usa.m4a"
+    },
+    {
+      id: "weihnachten-schweden-neu",
+      url: "audio/schweden_neu.m4a",
+      title: "Weihnachten in Schweden (neu)",
+      filename: "weihnachten-in-schweden-neu.m4a"
+    },
+    {
+      id: "weihnachten-lappland-neu",
+      url: "audio/lappland_neu.m4a",
+      title: "Weihnachten in Lappland (neu)",
+      filename: "weihnachten-in-lappland-neu.m4a"
     }
   ]
 };
